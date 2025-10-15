@@ -1,9 +1,9 @@
 snapshots:
-  - name: gold_items
+  - name: gold_items_snap
     relation: ref('source_gold_items')
     config:
       schema: gold
-      database: dbt_tutorial_prod
+      database: '{{ target.catalog }}'
       unique_key: id
       strategy: timestamp
       updated_at: updateDate
