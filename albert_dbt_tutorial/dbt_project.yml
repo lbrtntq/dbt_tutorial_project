@@ -34,3 +34,16 @@ models:
     # Config indicated by + and applies to all files under models/example/
     bronze:
       +materialized: table # other options: view, incremental
+      +schema: bronze
+
+    silver:
+      +materialized: table # other options: view, incremental
+      +schema: silver
+
+    gold:
+      +materialized: table # other options: view, incremental
+      +schema: gold
+
+seeds:
+  albert_dbt_tutorial:
+    +schema: bronze
