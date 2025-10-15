@@ -6,7 +6,6 @@ albert_dbt_tutorial:
       http_path: /sql/1.0/warehouses/e506b51a87a13d22
       schema: default
       threads: 1
-      #token: #dapi5c323159b49087129811cd3b5187c36f
       type: databricks
     prod:
       catalog: dbt_tutorial_prodc
@@ -14,6 +13,5 @@ albert_dbt_tutorial:
       http_path: /sql/1.0/warehouses/e506b51a87a13d22
       schema: default
       threads: 1
-      #token: #dapi5c323159b49087129811cd3b5187c36f
       type: databricks
   target: dev
